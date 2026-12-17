@@ -1,8 +1,4 @@
-# Assignment 1: Introduction to Machine Learning
-
-**Author:** Rudnic Otilia (331CB)  
-**Date:** May 5, 2026
-
+Introduction to Machine Learning
 ---
 
 ## 1. Exploratory Data Analysis (EDA)
